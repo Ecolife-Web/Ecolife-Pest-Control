@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Sitemap: https://ecolifepestcontrol.co.ke/sitemap.xml
